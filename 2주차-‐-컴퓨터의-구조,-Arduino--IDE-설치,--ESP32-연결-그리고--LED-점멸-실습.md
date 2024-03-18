@@ -15,6 +15,8 @@
 
 **4. 내장 LED 점멸 실습**
 * 코드 작성
+* 실습 결과
+* 실습 간 에러 발생 및 해결
 
 # 1.컴퓨터의 구조
 
@@ -65,7 +67,21 @@ Arduino IDE 내에서 ESP32를 프로그래밍 하려면 프로그램 내부에 
 
 사이드 탭에서 보드 매니저를 선택한 후 ESP32 by Espressif Systems 검색 후 설치한다.
 
-### 3. 컴퓨터와 ESP32를 USB 케이블로 연결 후 세팅
+### 3.ESP32 드라이버 다운로드 및 드라이버 업데이트
+![아두이노 드라이버](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/f6c071ed-9ceb-4c88-ac5b-56b53006e343)
+후 세팅
+* 장치관리자 창에 기타 장치에 저런 식으로 장치가 인식된다면 프로그램 내에서 보드를 선택할 수 없다.
+
+https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
+![드라이버설치](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/fd2f6178-ce36-4db0-83ae-8946c6b6cd32)
+* 위 사이트에 들어가 "CP210X Universal Windows Driver"을 다운받는다. 
+
+![아두이노 드라이버](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/f4ab00f5-1630-42bb-934d-acfd39e8ea93)
+
+* 드라이버 다운 후 다시 장치관리자에서 장치를 우클릭 후 드라이버 업데이트를 마친다.
+
+### 3. 컴퓨터와 ESP32를 USB 케이블로 연결 
+
 
 
 ![esp32 5](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/5638cc6c-25e3-4293-911a-76167c602ae7)
@@ -73,14 +89,53 @@ Arduino IDE 내에서 ESP32를 프로그래밍 하려면 프로그램 내부에 
 본체 usb포트에 ESP32 연결 -> 프로그램 상단 툴바에 알수 없음 COM1을 누른다 -> 위 창에서 ESP32 Dev Module를 검색 후 선택한다.
 
 
+
+
 # 4. 내장 LED 점멸 실습
-이번 주의 실습 내용은 ESP32 보드에 장착되어있는 파란색 LED를 점멸시키는 것이다.
-## 코드 작
+이번 주의 실습 목표는 ESP32 보드에 장착되어있는 파란색 LED를 점멸시키는 것이다.
+## 코드 작성
+프로그램 스케치 창에 LED점멸 명령을 실행시키기 위해 아래와 같은 소스 코드를 입력한다.
+<pre>
+
+<code>
+ `int LED_BLUE = 2; // LED가 연결된 핀 번호는 2입니다.   `
+   
+`void setup() {   `
+     
+  `pinMode(LED_BLUE, OUTPUT);   `
+`}   `
 
 
+`void loop() { // 반복 실행합니다.   `
+  `digitalWrite(LED_BLUE, HIGH);  // LED를 켭니다.   `
+  `delay(1000);    // 1초 동안 대기합니다.                  `
+  `digitalWrite(LED_BLUE, LOW);   // LED를 끕니다.   `
+  `delay(1000);    // 1초 동안 대기합니다.                     `
+`}`
+</code>
+</pre>
+
+## 실습 결과 
+
+위 코드를 작성했다면 '->' 모양의 부분을 클릭해 업로드를 시킨 후 결과를 확인한다.
 
 
 
   
+
+https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/33ef0635-2d08-45e8-a034-0213114b1ae6
+
+
+
+
+
+파란 LED가 점등이 되는 것을 확인하며 업로드가 정상적으로 되었는 지 실습을 마무리 한다.
+
+## 실습 간 에러 발생 및 해결
+코드를 짜기 전 부터 ESP32보드와 컴퓨터 포트 연결이 일체 안되는 상황이 발생했다. 다른 컴퓨터를 써보거나 USB포트를 옮겨가면서 연결해봤지만 해결이 안되었다. 
+연결하는 컴퓨터와 Arduino 프로그램이 원인인 것은 아니라고 판단해 보드 자체에 불량은 없는 지 확인했다. 확인하던 중 보드에 케이블을 연결하는 5핀 단자 안에 칩이 약간 휘어져있는 것을 확인했고 핀셋으로 조정을 시도해보았다. 다행히 커넥터가 잘 작동했고 포트에도 문제 없이 인식되어 실습을 이어나갈 수 있었다.
+
+# 느낀점
+* 나의 첫 스마트 디바이스 실습을 해보았다. ESP32 보드가 작은 크기임에도 불구하고 수많은 기능을 실행시킬 수 있다는 것이 흥미롭게 다가왔다.  실습 시작 전부터 장치가 인식을 못해 원인을 찾느라 시간을 많이 사용했지만 오히려 우여곡절로 원인을 스스로 파악하고 해결하며 실습 목표를 달성한 것이 의미 있게 남겨졌다. 이제 장치는 정상적으로 인식되니 앞으로 다양한 코드를 업로드시키며 ESP32의 많은 기능들을 경험해보고싶다.
 
 
