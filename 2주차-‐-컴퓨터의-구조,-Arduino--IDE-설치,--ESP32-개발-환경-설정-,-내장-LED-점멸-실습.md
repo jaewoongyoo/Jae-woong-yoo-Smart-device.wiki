@@ -10,7 +10,7 @@
 
 **3. Arduino IDE 실행**
 * Arduino IDE 설치 방법
-* ESP32 연결
+* ESP32 개발환경설정
 
 
 **4. 내장 LED 점멸 실습**
@@ -52,7 +52,7 @@
 다음 사이트에서 Arduino IDE 프로그램을 설치한다.
 * https://www.arduino.cc/en/software
 ![아두이노](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/badcbbb6-1a3f-4d92-92c4-f226346be9b0)
-## 3-2) ESP32 연결
+## 3-2) ESP32 개발환경설정
 Arduino IDE 내에서 ESP32를 프로그래밍 하려면 프로그램 내부에 ESP32를 추가해야한다.
 
 ### 1. 추가 보드 관리자에 ESP32 추가 
