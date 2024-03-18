@@ -28,7 +28,7 @@
 ![CPU1](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/c7ff635e-6747-4fff-8217-d13ea29bd6c3)
 
  * CPU를 구성하는 트랜지스터 반도체 (전자와 양공의 이동을 통해 전류 형성)
- * 트랜지스터를 이용한 논리 회로의 구성 (AND, OR, NOT, XOR게이트)
+ * 논리 회로의 구성 (AND, OR, NOT, XOR게이트)
  * 논리 게이트를 이용한 산술 논리 장치 형성(ALU)
  * CPU의 여러 메모리의 정보를 저장하는 레지스터
  * 위 구성 요소들을 거쳐 인출->해석->실행->저장 의 과정을 거쳐 명령어 실행
