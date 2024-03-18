@@ -80,7 +80,7 @@ https://www.silabs.com/developers/usb-to-uart-bridge-vcp-drivers?tab=downloads
 
 * 드라이버 다운 후 다시 장치관리자에서 장치를 우클릭 후 드라이버 업데이트를 마친다.
 
-### 3. 컴퓨터와 ESP32를 USB 케이블로 연결 
+### 4. 컴퓨터와 ESP32를 USB 케이블로 연결 
 
 
 
