@@ -299,8 +299,11 @@ void loop() {
 * Unknown Characteristic 오른쪽 위를 향한 화살표를 누른 후 색을 바꾸기 위해 255,0,0을 입력하고 text로 바꾸면 된다.
 
 **3. 실습 결과**   
-![KakaoTalk_20240402_173545181](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/e394c77c-159b-4071-9d5c-633bbe9e7d3d)      
-   
+  
+![KakaoTalk_20240402_173545181](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/865bd2e7-aea7-48be-8a8b-84032fd72862)
+
+
+
 
 
 ![KakaoTalk_20240402_175641099](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/32ef53e4-1a61-40fc-ae3d-971498b5a88e)    
