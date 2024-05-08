@@ -140,7 +140,11 @@ void loop() {
   
   delay(1000);                           // 1초 대기
 }           
-</pre>
+</pre>                
+           
+*  초음파센서Triger 핀은 Output, Echo 핀은Input으로 설정 - 1.2번 code      
+*  Triger 핀으로 초음파를 송신, echo 핀에 수신된 초음파 시간을 측정  - 17번, 21번 code     
+*  시간에 따른 거리 계산 코드 -24번 code
 ### 4.실습 결과       
 ![실습결과 1](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/fb6a2fd2-3054-4772-ba5e-9173385108bd)          
 
@@ -260,7 +264,14 @@ float readUltrasonicSensor() {
   return distance;
 }
 
-</pre>      
+</pre>             
+       
+* 실습 환경에 맞게 SSID와 PASSWORD를 수정 - 5,6번 code
+* MQTT 서버 주소를 설정 - 12번 code    
+* MQTT client 객체를 선언하고 wifi가 연결되면 서버와 포트를 클라이언트에 지정 - 15번 code    
+* 초음파 센서 값을 "user1/esp32/ultra" 토픽으로 Publish (String 함수 사용) - 84~87번 code     
+* MQTT 서버 연결 시에 고유한 Client ID를 생성해주는 코드 - 54번 code
+
          
 
 ### 3. 결과 확인을 위한 MQTT dashboard 앱 세팅        
