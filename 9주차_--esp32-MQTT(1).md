@@ -228,7 +228,7 @@ float readUltrasonicSensor() {
        
 ![실습 6](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/5fa38234-984e-487b-b5d4-e7fd62b9fda5)
 
-### 4.실습 결
+### 4.실습 결과
  
 
 
