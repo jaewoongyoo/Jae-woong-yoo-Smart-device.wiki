@@ -288,8 +288,39 @@ float readUltrasonicSensor() {
        
 ![실습 6](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/5fa38234-984e-487b-b5d4-e7fd62b9fda5)
 
-### 4.실습 결과
+### 4.실습 결과        
+
+## 2-3) 능동 부저 제어      
+### 1. 준비물        
+
+![스크린샷 2024-05-08 153435](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/3bb2f7a5-f02e-4008-b88e-d1e443669c68)        
+### 2. 능동 부저 모듈 연결     
+![실습 9](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/14d12a7b-781f-4499-aa2e-2df67d98b30c)           
+    
+### 3. 코드 작성      
+<pre>
+const int buzzerPin = 2; //led 핀 번호 설절
  
+void setup (){
+  pinMode (buzzerPin,OUTPUT );//buzzerPin 을 출력으로 설정
+}
+ 
+void loop (){
+  digitalWrite (buzzerPin, HIGH ); //buzzerPin 에 HIGH 값 쓰기
+  delay (500 ); // 0.5 초 기다리기
+  digitalWrite (buzzerPin, LOW ); //buzzerPin 에 LOW 값 쓰기
+  delay (1000 ); // 1 초 기다리기
+}
+</pre>
+          
+### 4. 실습 결과        
+
+https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/fdf3b007-a9a9-4735-9a02-0db5dc2f4504          
+
+* 코드를 컴파일 시킨 후 능동부저는 자체적으로 진동체를 가지고 있어 전원만 넣어주면 소리가 나는 것을 확인할 수 있다.
+
+
+
 
 
 
