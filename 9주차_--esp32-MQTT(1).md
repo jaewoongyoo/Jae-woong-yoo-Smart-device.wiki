@@ -332,19 +332,19 @@ https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/fdf3b
 * 코드를 컴파일 시킨 후 능동부저는 자체적으로 진동체를 가지고 있어 전원만 넣어주면 소리가 나는 것을 확인할 수 있다.       
 
 ## 3-4) 능동 부저 MQTT Subcrib 실습
-### 2. 코드 작성   
-<pre>
+### 1.코드 작성    
+```
 #include <WiFi.h>
 #include <PubSubClient.h>
  
 // 다음 변수들을 당신의 SSID와 비밀번호로 대체하세요.
-const char* ssid ="2.4";
-const char* password = "0312086106";
+const char* ssid = "Wifi5.0";
+const char* password = "102810281028";
 
 // MQTT 브로커 IP 주소를 여기에 입력하세요 (예: "192.168.1.144")
 const char* mqtt_server = "test.mosquitto.org";
 const int mqttPort = 1883 ;
-const char * mqttTopic = "buzzer"; // 사용자에 맞게 변경
+const char * mqttTopic = "user1/esp32/buzzer"; // 사용자에 맞게 변경
 const int buzzerPin = 2 ; // 부저에 연결된 GPIO 핀 번호
  
 WiFiClient espClient;
@@ -426,7 +426,11 @@ void reconnect(){
     }
   }
 }
-</pre>
+```      
+2.실습 결과      
+
+https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/0f40f8ff-f00e-4d6b-8348-8c9da4b78bbb
+
 
 
 
