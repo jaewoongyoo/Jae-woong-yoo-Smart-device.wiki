@@ -274,21 +274,31 @@ float readUltrasonicSensor() {
 
          
 
-### 3. 결과 확인을 위한 MQTT dashboard 앱 세팅        
-**1."초음파 센서" 대시 보드 추가**       
+### 3.      
+**1. IoT MQTT Panel 앱 설치**       
+
      
+![1](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/1f81d5f7-03a5-4ae7-bcd4-490adb368c74)
+ 
+**2. 커넥션 추가 및 대쉬보드 추가**             
+   
+![2](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/ed140a9b-6a2c-421d-9675-fda35ff95ec5)    
 
-![실습 4](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/16df4412-5862-4be7-bdf3-7778cc5b7088)      
+   
+![4](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/cfd23e0c-f1d1-47a1-902f-86517c7ea308)        
 
-**2. 텍스트 위젯 설정**        
-      
-![실습 5](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/c0523d20-bbae-43d1-b2a4-7b5e6651741b)            
+![3](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/8be636c4-8d82-4213-bef5-a4508227d218)
 
-**3. 커넥션 정보 확인**      
+**3.TEXT.Pannel추가**      
        
-![실습 6](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/5fa38234-984e-487b-b5d4-e7fd62b9fda5)
+![5](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/76186c43-ba60-42db-853c-500fdf9f5d3f)      
+
 
 ### 4.실습 결과        
+https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/378dc8a0-bc1f-492b-8acb-1e2b969e2cbf          
+  
+핸드폰과 초음파 센서간 거리가 멀어지거나 가까워 질 때마다 측정값이 달라지는 것을 핸드폰 화면에서 확인할 수 있었다.
+    
 
 ## 2-3) 능동 부저 제어      
 ### 1. 준비물        
