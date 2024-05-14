@@ -13,6 +13,8 @@
 **3. 실습**
 * 3-1) 초음파 센서 거리측정
 * 3-2) 초음파 센서 데이터를 발행하는 Publisher 만들기
+* 3-3) 능동 부저 연결 
+* 3-4) 능동 부저 MQTT Subcriber 실습
       
 # 1. IOT (사물인터넷) 프로토콜      
 ## 정의
@@ -300,7 +302,7 @@ https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/378dc
 핸드폰과 초음파 센서간 거리가 멀어지거나 가까워 질 때마다 측정값이 달라지는 것을 핸드폰 화면에서 확인할 수 있었다.
     
 
-## 2-3) 능동 부저 제어      
+## 3-3) 능동 부저 제어      
 ### 1. 준비물        
 
 ![스크린샷 2024-05-08 153435](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/3bb2f7a5-f02e-4008-b88e-d1e443669c68)        
@@ -327,8 +329,12 @@ void loop (){
 
 https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/fdf3b007-a9a9-4735-9a02-0db5dc2f4504          
 
-* 코드를 컴파일 시킨 후 능동부저는 자체적으로 진동체를 가지고 있어 전원만 넣어주면 소리가 나는 것을 확인할 수 있다.
+* 코드를 컴파일 시킨 후 능동부저는 자체적으로 진동체를 가지고 있어 전원만 넣어주면 소리가 나는 것을 확인할 수 있다.       
 
+## 3-4) 능동 부저 MQTT Subcrib 실습
+### 2. 코드 작성   
+<pre>
+</pre>
 
 
 
