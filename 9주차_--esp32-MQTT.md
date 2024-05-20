@@ -427,7 +427,7 @@ void reconnect(){
   }
 }
 ```      
-2.실습 결과      
+### 2.실습 결과      
 
 https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/0f40f8ff-f00e-4d6b-8348-8c9da4b78bbb
 
