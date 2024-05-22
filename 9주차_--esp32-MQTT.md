@@ -14,7 +14,10 @@
 * 3-1) 초음파 센서 거리측정
 * 3-2) 초음파 센서 데이터를 발행하는 Publisher 만들기
 * 3-3) 능동 부저 연결 
-* 3-4) 능동 부저 MQTT Subcriber 실습
+* 3-4) 능동 부저 MQTT Subcriber 실습     
+     
+**4. 실습**     
+
       
 # 1. IOT (사물인터넷) 프로토콜      
 ## 정의
@@ -429,7 +432,11 @@ void reconnect(){
 ```      
 ### 2.실습 결과      
 
-https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/0f40f8ff-f00e-4d6b-8348-8c9da4b78bbb
+https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/0f40f8ff-f00e-4d6b-8348-8c9da4b78bbb       
+       
+      
+# 4. 후기
+9주차 MQTT를 활용해보며 실습을 해보았다. 이번 시간은 직접적인 실습보단 IOT서비스의 핵심인 MQTT의 대해 공부한 것이 매우 유익했다. 원격 간의 브로커와 클라이언트가 어떤 동작 원리로 메세지를 주고 받고 할 수 있는 지 알 게 되었다. 초음파 센서와 MQTT 앱을 통해 핸드폰으로 초음파 센서의 측정값을 실시간으로 확인 할 수 있던 것이 매우 신기하고 재밌었다. 
 
 
 
