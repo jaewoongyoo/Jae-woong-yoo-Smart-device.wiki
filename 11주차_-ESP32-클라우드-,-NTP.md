@@ -218,7 +218,16 @@ void onLedStateChange()  {
     digitalWrite(led_pin, LOW);
   }
 ```           
-4.실습 결과
+4.실습 결과        
+       
+![KakaoTalk_20240528_215158540](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/2a600ec5-15a7-4de1-b769-612cbaf7b7df)               
+     
+
+![KakaoTalk_20240528_215221253](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/0167878d-3da6-4754-aad9-f528944af418)            
+     
+
+* 코드를 클라우드에서 컴파일 시키면 설정해둔 위젯에 측정값이 출력되는 것을 확인할 수 있었다.
+
     
 
 ## 3-2) OLED 디스플레이에 문자를 출력   
@@ -408,7 +417,11 @@ void loop() {
        
 ![KakaoTalk_20240522_165216329](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/2fa978ae-a289-4252-a7e0-96898fecf49c)   
 
-* 코드를 업로드 시키게 되면 OLED화면에 실시간 시간이 출력되는 것을 확인할 수 있었다.
+* 코드를 업로드 시키게 되면 OLED화면에 실시간 시간이 출력되는 것을 확인할 수 있었다.       
+     
+   
+# 후기       
+이번 주엔 아두이누 클라우드와 NTP를 활용하는 실습을 해보았다. 이번 실습을 통해 아두이노 IDE의 광대한 기능을 체감할 수 있었다. 여러 차례 해왔던 센서의 데이터 측정값을 외부 데이터베이스에서 확인할 수 있었고 무엇보다 완성도 있는 클라우드에서 위젯을 통하여 보기 쉽게 확인할 수 있었던 것이 좋았다. 두번째로 NTP를 활용하여 LED센서에 문자와 실시간 시간을 출력하는 실습은 지금까지 했던 ESP32 모듈을 활용했던 실습 중에서 제일 재밌었다. 코드도 간편하긴 했지만 이번 학기 자바스크립트를 배우면서 실시간으로 시간을 출력하는 코드를 배우고 있기 때문에 코드를 이해하는 데 도움이 많이 되었다.
 
         
        
