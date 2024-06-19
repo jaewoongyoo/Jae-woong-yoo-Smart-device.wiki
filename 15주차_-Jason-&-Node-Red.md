@@ -5,11 +5,15 @@
 * 1-3) Jason의 주요 문법       
 
 **2. Node Red**    
+*  Node Red 란?    
+*  Node Red의 사용     
 
+**3. 실습**    
+* 3-1)
+* 3-2)        
 
-**2. 실습**    
-* 2-1)
-* 2-2)        
+      
+**4. 후기**        
          
          
 # 1. Jason        
@@ -58,7 +62,17 @@
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/e1b47d8e-846b-42f6-9e28-a7a0edf548e4)       
 
      
-* **IoT 처럼 다양한 데이터 모델과 연결하여 웹으로 시각화 할 수 있게 보여지는 용도 라즈베리 파이의 센서등을 시각화 하는 용도로 개발다. 그렇지만 일반적인 웹도 만들 수 있다.**
+* **IoT 처럼 다양한 데이터 모델과 연결하여 웹으로 시각화 할 수 있게 보여지는 용도 라즈베리 파이의 센서등을 시각화 하는 용도로 개발다. 그렇지만 일반적인 웹도 만들 수 있다.**             
+          
+ # 3. 실습           \
+## 3-1) Jason 디코딩        
+### 1. 라이브러리 설치 ("Arduinojson by Benoit Blanchon")                 
+![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/baccf1af-3a75-4259-95a9-39008f9c12d6)             
+### 2. 버퍼 사이즈 계산 ("https://arduinojson.org/v6/assistant/#/step1")  & Processor와 Mode, Input type 설정
+ 
+ 
+   
+
 
 
 
