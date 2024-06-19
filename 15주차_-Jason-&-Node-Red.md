@@ -10,7 +10,8 @@
 
 **3. 실습**    
 * 3-1) Jason 디코딩
-* 3-2) Jason 인코딩            
+* 3-2) Jason 인코딩          
+* 3-3) 카카오톡 서버에서 받은 Json을 Decoding하여 Expire 값을 확인         
 
       
 **4. 후기**        
@@ -434,7 +435,10 @@ bool update_access_token() {
   return retVal;
 }
    
-```           
+```            
+  
+## 2. 실습 결과  
+       
          
   
           
