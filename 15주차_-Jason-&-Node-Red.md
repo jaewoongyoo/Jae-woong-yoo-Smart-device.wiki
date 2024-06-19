@@ -68,7 +68,11 @@
 ## 3-1) Jason 디코딩        
 ### 1. 라이브러리 설치 ("Arduinojson by Benoit Blanchon")                 
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/baccf1af-3a75-4259-95a9-39008f9c12d6)             
-### 2. 버퍼 사이즈 계산 ("https://arduinojson.org/v6/assistant/#/step1")  & Processor와 Mode, Input type 설정
+### 2. 버퍼 사이즈 계산 ("https://arduinojson.org/v6/assistant/#/step1")  & Processor와 Mode, Input type 설정              
+![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/9ef728fc-8cb2-47fc-80f2-c67718a05027)               
+          
+
+
  
  
    
