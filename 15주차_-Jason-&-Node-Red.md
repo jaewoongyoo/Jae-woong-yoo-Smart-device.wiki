@@ -148,7 +148,9 @@ void loop() {
 }
 ```    
 ### 4. 실습 결과       
-![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/7fb5043f-59ed-4d09-b925-59fb94a5f48c)          
+![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/7fb5043f-59ed-4d09-b925-59fb94a5f48c)         
+* **JSON문자열의 데이터을 파싱하여 각각의 값으로 출력된 것을 확인할 수 있었다.**
+         
            
 ## 2-2) Jason 인코딩     
 ### 1. 버퍼 사이즈 계산            
@@ -233,7 +235,9 @@ void loop() {
 ``` 
 
 ### 3. 실습 결과       
-![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/f9d55a32-b3db-43fd-aad8-3b0a547bbbe7)             
+![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/f9d55a32-b3db-43fd-aad8-3b0a547bbbe7)          
+      
+*  **data를 JSON문자열로 출력합니다. 줄 바꿈 없는 양식이나 줄바꿈 있는 양식을 선택하여 출력할 수 있었다.**       
           
 ## 2-2) 카카오톡 서버에서 받은 Json을 Decoding하여 Expire 값을 확인        
 ### 1. 코드작성     
