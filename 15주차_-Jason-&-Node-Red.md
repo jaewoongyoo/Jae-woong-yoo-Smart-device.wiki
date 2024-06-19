@@ -69,7 +69,8 @@
 ## 3-1) Jason 디코딩        
 ### 1. 라이브러리 설치 ("Arduinojson by Benoit Blanchon")                 
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/baccf1af-3a75-4259-95a9-39008f9c12d6)             
-### 2. 버퍼 사이즈 계산 ("https://arduinojson.org/v6/assistant/#/step1")  & Processor와 Mode, Input type 설정              
+### 2. 버퍼 사이즈 계산 
+**1. "https://arduinojson.org/v6/assistant/#/step1" 접속 및 & Processor와 Mode, Input type 설정**         
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/9ef728fc-8cb2-47fc-80f2-c67718a05027)        
          
 ```         
@@ -89,7 +90,7 @@
 
            
           
-**3. 권장 버퍼 크기 확인**
+**2. 권장 버퍼 크기 확인**
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/3b01a300-2a1b-4b72-a7c6-10f361a7d83e)                   
            
 #4. code 작성
@@ -437,7 +438,11 @@ bool update_access_token() {
    
 ```            
   
-## 2. 실습 결과  
+## 2. 실습 결과        
+![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/4c3fcd44-4cd7-47f5-9694-71f082ca0a8f)       
+
+지난 토양 실습 센서 실습과 같이 카카오톡으로 센서의 측정값들이 카카오톡으로 전송되는 것을 확인할 수 있었다.
+
        
          
   
