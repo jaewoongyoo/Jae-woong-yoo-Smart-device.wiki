@@ -14,7 +14,7 @@
 * 3-3) 카카오톡 서버에서 받은 Json을 Decoding하여 Expire 값을 확인         
 
       
-**4. 후기**        
+       
          
          
 # 1. Jason        
