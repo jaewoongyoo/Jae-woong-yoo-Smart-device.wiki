@@ -96,7 +96,7 @@
 **2. 권장 버퍼 크기 확인**
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/3b01a300-2a1b-4b72-a7c6-10f361a7d83e)                   
            
-### 4. code 작성
+### 3. code 작성
 ```
 #include <ArduinoJson.h>
 void setup() {
