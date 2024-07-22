@@ -65,7 +65,7 @@
      
 * **IoT 처럼 다양한 데이터 모델과 연결하여 웹으로 시각화 할 수 있게 보여지는 용도 라즈베리 파이의 센서등을 시각화 하는 용도로 개발다. 그렇지만 일반적인 웹도 만들 수 있다.**             
           
- # 3. 실습           
+ # 실습           
 ## 3-1) Jason 디코딩        
 ### 1. 라이브러리 설치 ("Arduinojson by Benoit Blanchon")                 
 ![image](https://github.com/jaewoongyoo/Jae-woong-yoo-Smart-device/assets/163230024/baccf1af-3a75-4259-95a9-39008f9c12d6)             
